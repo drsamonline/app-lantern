@@ -1,5 +1,11 @@
 # Lantern
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="app-lantern — A whole library served over your own Wi-Fi — browse and search offline content on the LAN, with no internet at any point." width="100%">
+</p>
+<!-- visual:end -->
+
 [![live demo](https://img.shields.io/badge/live%20demo-open%20the%20library-f0b429?style=flat-square&labelColor=0b0e12)](https://drsamonline.github.io/app-lantern/demo/)
 [![test](https://github.com/drsamonline/app-lantern/actions/workflows/test.yml/badge.svg)](https://github.com/drsamonline/app-lantern/actions/workflows/test.yml)
 [![audit](https://img.shields.io/badge/audit-in%20the%20suite-f0b429?style=flat-square&labelColor=0b0e12)](tools/audit.mjs)
